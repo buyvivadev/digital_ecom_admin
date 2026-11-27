@@ -4,7 +4,7 @@ import { formatThai } from '@/utils/thaiTime'
 import { Document, Page, Text, View, Image, StyleSheet, Font } from '@react-pdf/renderer'
 import { createTw } from 'react-pdf-tailwind'
 import { currencyMap } from '@/utils/currency'
-import logoDark_M from '@/assets/img/logo/globe.png'
+import logoDark_M from '@/assets/img/logo/default-logo.png'
 
 Font.register({
   family: 'Sarabun',
@@ -107,7 +107,7 @@ const InvoicePDF = ({ data, globalSetting }) => {
           </View>
 
           <View style={tw('text-right')}>
-            <Image src={logoSrc} style={tw('w-28 h-auto mb-2 ml-auto')} />
+            <Image src={logoSrc} style={tw('w-40 h-auto mb-2 ml-auto')} />
             <Text style={tw('text-xs text-muted')}>{globalSetting?.email}</Text>
           </View>
         </View>

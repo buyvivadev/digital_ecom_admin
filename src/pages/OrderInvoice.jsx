@@ -27,8 +27,8 @@ import { AdminContext } from '@/context/AdminContext'
 import OrderServices from '@/services/OrderServices'
 import Invoice from '@/components/invoice/Invoice'
 import Loading from '@/components/preloader/Loading'
-import logoDark_M from '@/assets/img/logo/globe.png'
-import logoLight_M from '@/assets/img/logo/globe.png'
+import logoDark_M from '@/assets/img/logo/default-logo.png'
+import logoLight_M from '@/assets/img/logo/default-logo.png'
 import PageTitle from '@/components/Typography/PageTitle'
 import spinnerLoadingImage from '@/assets/img/spinner.gif'
 import useUtilsFunction from '@/hooks/useUtilsFunction'
@@ -117,7 +117,7 @@ const OrderInvoice = () => {
               <div className="lg:text-right text-left">
                 <h2 className="lg:flex lg:justify-end text-lg font-serif font-semibold mt-4 lg:mt-0 lg:ml-0 md:mt-0">
                   {theme === 'dark' ? (
-                    <img src={globalSetting?.logo || logoLight_M} alt={globalSetting?.company_name || "logo"} width="110" />
+                    <img src={globalSetting?.logo || logoLight_M} alt={globalSetting?.company_name || "logo"} width="130" className="rounded-md bg-white p-1.5" />
                   ) : (
                     <img src={globalSetting?.logo || logoDark_M} alt={globalSetting?.company_name || "logo"} width="110" />
                   )}

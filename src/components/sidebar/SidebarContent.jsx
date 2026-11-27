@@ -8,8 +8,8 @@ import { IoLogOutOutline } from 'react-icons/io5'
 
 // internal import
 import sidebar from '@/routes/sidebar'
-import logoDark from '@/assets/img/logo/globe.png'
-import logoLight from '@/assets/img/logo/globe.png'
+import logoDark from '@/assets/img/logo/default-logo.png'
+import logoLight from '@/assets/img/logo/default-logo.png'
 import { AdminContext } from '@/context/AdminContext'
 import SidebarSubMenu from '@/components/sidebar/SidebarSubMenu'
 import useGetCData from '@/hooks/useGetCData'
@@ -58,7 +58,7 @@ const SidebarContent = () => {
       {/* Logo */}
       <a className="text-gray-900 dark:text-gray-200 block mb-6" href="/dashboard">
         {theme === 'dark' ? (
-          <img src={globalSetting?.logo || logoLight} alt={shopName} width="135" className="pl-6" />
+          <img src={globalSetting?.logo || logoLight} alt={shopName} width="135" className="ml-6 rounded-lg bg-white p-2" />
         ) : (
           <img src={globalSetting?.logo || logoDark} alt={shopName} width="135" className="pl-6" />
         )}
